@@ -1,8 +1,21 @@
 import { useEffect, useState } from 'react';
+
 import {
-  makeStyles, tokens, Card, CardHeader, Text, Badge, Button, Spinner,
-  Dialog, DialogSurface, DialogTitle, DialogBody, DialogContent, DialogActions,
+  makeStyles,
+  tokens,
+  Card,
+  Text,
+  Badge,
+  Button,
+  Spinner,
+  Dialog,
+  DialogSurface,
+  DialogTitle,
+  DialogBody,
+  DialogContent,
+  DialogActions,
 } from '@fluentui/react-components';
+
 import { useI18n } from '../i18n';
 import { getSessionHeader } from '../App';
 import { useDetailDrawer } from '../contexts/DetailDrawerContext';
