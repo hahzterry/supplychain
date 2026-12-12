@@ -1,7 +1,9 @@
 [project]
 name = "rashid-backend"
 version = "0.1.0"
+description = "VIDWMS Dock Intelligence Backend"
 requires-python = ">=3.11"
+
 dependencies = [
     "fastapi[standard]",
     "agent-framework>=1.2",
@@ -17,17 +19,24 @@ dependencies = [
 ]
 
 [build-system]
-requires = ["setuptools>=68"]
+requires = [
+    "setuptools>=68",
+    "wheel",
+]
 build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+include-package-data = true
+
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["app", "app.*"]
+include = [
+    "app",
+    "app.*",
+]
 exclude = [
     "static",
     "static.*",
     "tests",
-    "tests.*"
+    "tests.*",
 ]
-
-[tool.setuptools]
-include-package-data = true
