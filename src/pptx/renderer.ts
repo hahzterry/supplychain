@@ -386,7 +386,7 @@ function addText(
       color: BRAND.text,
       margin: 0,
       breakLine: false,
-      valign: 'mid',
+      valign: 'middle',
       ...options,
     },
   );
@@ -437,7 +437,7 @@ function renderWordmark(
       fontFace: FONT,
       fontSize,
       margin: 0,
-      valign: 'mid',
+      valign: 'middle',
     },
   );
 }
@@ -920,7 +920,7 @@ function renderTitleSlide(
       color: BRAND.white,
 
       fit: 'shrink',
-      valign: 'mid',
+      valign: 'middle',
     },
   );
 
@@ -2260,8 +2260,6 @@ function renderChart(
 
           showValue: false,
 
-          showCatName: false,
-
           showBorder: false,
 
           valGridLine: {
@@ -2558,9 +2556,6 @@ export async function renderDeck(
 
   pptx.title =
     reportTitle;
-
-  pptx.lang =
-    'en-US';
 
   let logoBase64:
     | string
