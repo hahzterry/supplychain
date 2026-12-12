@@ -1861,7 +1861,7 @@ function renderDataTable(
 
               margin: 0.08,
 
-              valign: 'mid',
+              valign: 'middle',
 
               border: {
                 type: 'solid',
@@ -2259,8 +2259,6 @@ function renderChart(
           showTitle: false,
 
           showValue: false,
-
-          showBorder: false,
 
           valGridLine: {
             color: BRAND.border,
