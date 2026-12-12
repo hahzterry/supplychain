@@ -1,10 +1,19 @@
 import { useEffect, useState } from 'react';
 import {
-  makeStyles, tokens, Card, CardHeader, Text, Badge,
+  makeStyles,
+  tokens,
+  Card,
+  CardHeader,
+  Text,
+  Badge,
   Spinner,
 } from '@fluentui/react-components';
 import {
-  BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, PieChart, Pie, Cell, ResponsiveContainer,
+  Tooltip,
+  PieChart,
+  Pie,
+  Cell,
+  ResponsiveContainer,
 } from 'recharts';
 import { useI18n } from '../i18n';
 import { getSessionHeader } from '../App';
